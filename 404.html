@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <link rel="stylesheet" href="/src/styles/index.css">
+    <link rel="icon" type="image/x-icon" href="/src/img/favicon.ico">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous">
+    <script type="module" src="/src/scripts/index.js" defer></script>
+    <title>404 — Page Not Found | Yare Sama</title>
+    <style>
+        .notfound-wrapper {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 80vh;
+            text-align: center;
+            padding: 0 20px;
+        }
+        .notfound-code {
+            font-family: Inconsolata, monospace;
+            font-size: 120px;
+            color: #ae6de3;
+            margin: 0;
+            line-height: 1;
+            letter-spacing: -4px;
+        }
+        .notfound-msg {
+            color: #bdc2d3;
+            font-family: Noto, sans-serif;
+            font-size: 26px;
+            font-weight: bold;
+            margin: 20px 0 10px;
+        }
+        .notfound-sub {
+            color: #707070;
+            font-family: Noto, sans-serif;
+            font-size: 17px;
+            margin: 0 0 44px;
+        }
+        .notfound-home {
+            color: #ae6de3;
+            border: 2px solid #ae6de3;
+            border-radius: 5px;
+            padding: 12px 40px;
+            text-align: center;
+            font-size: 20px;
+            text-decoration: none;
+            font-family: Inconsolata, monospace;
+            transition: background-color 0.2s ease;
+        }
+        .notfound-home:hover {
+            background-color: #43215e;
+        }
+        @media (max-width: 600px) {
+            .notfound-code { font-size: 80px; }
+            .notfound-msg  { font-size: 20px; }
+        }
+    </style>
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header>
+        <nav id="nav">
+            <div class="navbar">
+                <a style="text-decoration:none;margin-left:0;padding:0" href="/">
+                    <img src="src/img/elaina/elaina-hero.jpg" alt="Elaina — The Ashen Witch" style="border-radius:5px;">
+                    <h4 class="nav-title"><i class="elaina-hat">🧙‍♀️</i>Yare<span class="nav-title-gap"></span>Sama</h4>
+                </a>
+                <div class="links">
+                    <a class="nav-link" href="/projects">Projects</a>
+                    <a class="nav-link" href="/publications">Publications</a>
+                    <a class="nav-link" href="/blogs">Blog</a>
+                </div>
+                <div class="hamburger" role="button" tabindex="0" aria-label="Toggle navigation menu" aria-expanded="false">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <div id="main-content"></div>
+
+    <div class="notfound-wrapper">
+        <p class="notfound-code">404</p>
+        <p class="notfound-msg">Page Not Found</p>
+        <p class="notfound-sub">The page you're looking for doesn't exist or has been moved.</p>
+        <a class="notfound-home" href="/">Go Home</a>
+    </div>
+
+    <footer>
+        <div id="socialLinks" class="icons"></div>
+        <p class="elaina-footer-quote">✦ "The world is vast, and I've only just set out." — Elaina, The Ashen Witch ✦</p>
+        <div class="github">
+            <a class="github-link" href="https://github.com/v3xlrm1nowo1/v3xlrm1nowo1.github.io">Copyright © Yare Sama</a>
+        </div>
+    </footer>
+
+    <script src="/src/scripts/utils.js"></script>
+</body>
+
+</html>
